@@ -1,0 +1,39 @@
+{
+  "name": "jinsei/clothing",
+  "description": "Jinsei Clothing - Premium E-Commerce & POS System",
+  "type": "project",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Jinsei Team",
+      "email": "info@jinsei.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.0",
+    "ext-pdo": "*",
+    "ext-mysqli": "*",
+    "ext-json": "*",
+    "ext-fileinfo": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Core\\": "core/",
+      "Controllers\\": "controllers/",
+      "Models\\": "models/",
+      "Middlewares\\": "middlewares/"
+    }
+  },
+  "scripts": {
+    "post-install-cmd": [
+      "mkdir -p public/uploads/products",
+      "mkdir -p public/uploads/banners",
+      "mkdir -p public/uploads/payments",
+      "mkdir -p public/uploads/profiles",
+      "mkdir -p public/uploads/receipts",
+      "mkdir -p logs",
+      "chmod 755 public/uploads",
+      "chmod 755 logs"
+    ]
+  }
+}

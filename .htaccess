@@ -1,0 +1,6 @@
+Options -Indexes
+RewriteEngine On
+
+# Redirect ke public folder
+RewriteCond %{REQUEST_URI} !^/jinsei-clothing/public/
+RewriteRule ^(.*)$ /jinsei-clothing/public/$1 [L]
